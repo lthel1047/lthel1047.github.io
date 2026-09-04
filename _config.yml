@@ -2,6 +2,7 @@ title: DevMin
 description: Unity3D 클라이언트 개발자 권강민의 포트폴리오
 url: "https://lthel1047.github.io"
 baseurl: ""
+timezone: Asia/Seoul
 
 author:
   name: 권강민
@@ -32,3 +33,4 @@ exclude:
   - node_modules
   - vendor/
   - README.md
+
